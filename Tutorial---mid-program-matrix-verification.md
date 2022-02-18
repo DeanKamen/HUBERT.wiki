@@ -21,6 +21,7 @@ For example, I am using export_header here to export the matrix “exp_int” an
 
 
 
+![image](https://user-images.githubusercontent.com/41880178/154731284-ee79c536-8a1f-4c91-8ee1-8fb8e4391adb.png)
 
 
 
@@ -28,6 +29,7 @@ For example, I am using export_header here to export the matrix “exp_int” an
 I use winSCP to interface with kia09
 
 
+![image](https://user-images.githubusercontent.com/41880178/154731324-8e2e4b5f-d73b-4066-8364-c561efd79916.png)
 
 
 
@@ -39,8 +41,11 @@ You can find the resulting header file at the top level of /I-BERT/
 
 5.  Add the header into the file that you are testing (it will only work for one file at a time careful of naming conflicts)
 
+![image](https://user-images.githubusercontent.com/41880178/154731392-a3f26550-a645-4212-bd41-c6cd25dc2c48.png)
+
 
 And then you can call the eq() function
+![image](https://user-images.githubusercontent.com/41880178/154731463-e3565e8c-8776-4b05-bd61-c61c0b88aa6f.png)
 
 
 When running your program eq() will spit out places where exp.matrix and softmax_b4_act differ. It uses LHS and RHS. Here we can see that exp.matrix is the LHS and the softmax_b4_act is the RHS.
