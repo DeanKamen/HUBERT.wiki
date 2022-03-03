@@ -8,3 +8,12 @@ When downloading this [link](https://www.intel.com/content/www/us/en/software-ki
 
 They keep changing the way you're supposed to install it, but its generally: 1. Have all of the big tar files in one directory (just 2 for Quartus and Cyclone10GX), and then 2. run the HLS installation EXE once installed.
 
+For convenience I do two things. 1. I have a CMD that starts in the hubert directory and 2. I put D:\Applications\intel_quartus\21.4\hls in my environment variables so that I can call init_hls from anywhere.
+
+To test if the installation works:
+
+1. Launch a cmd and run the init_hls bat file in the hls folder. It should be all green.
+2. type in the command "devenv /useenv" to launch a Visual Studios 2017 session with environment variables correctly assigned. Visual studios solutions need to be set up with the proper options according to the User guide, however, OpenCL-HUBERT.sln should open up and compile properly.
+3. "build.bat" calls the i++ command. Use this to test if your installation can compile the OpenCL-HUBERT project.
+
+
