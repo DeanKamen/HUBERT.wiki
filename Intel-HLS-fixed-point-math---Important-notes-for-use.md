@@ -2,6 +2,7 @@
 ac_fixed and the corresponding ac_int and ac_float seem to be owned by Siemens as of the writing of this wiki. Intel has wrapped this library so it can be used in Intel HLS. 
 
 Siemens documentation [here](https://github.com/hlslibs/ac_types/blob/master/pdfdocs/ac_datatypes_ref.pdf) 
+
 Intel documentation [here](https://www.intel.com/content/www/us/en/develop/documentation/oneapi-fpga-optimization-guide/top/optimize-your-design/resource-use/data-types-and-operations/var-prec-fp-sup/declare-and-use-the-ac-data-types/declare-the-ac-fixed-data-type.html) and [here](https://www.intel.com/content/www/us/en/docs/programmable/683349/21-3/pro-edition-header-files.html#pry1548359145988__hls_ac_fixed.h)
 
 The second link has the path of the "tutorials" intel gives you in your Quartus/HLS installation. Its really just an example of how to call the template types, and tells you virtually nothing about how to use it. Visit Siemens for that information.
