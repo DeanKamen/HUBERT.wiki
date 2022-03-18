@@ -18,3 +18,13 @@ typedef fixed ac_fixed<16, 14, true> which is how I am representing a 16 bit fix
 There are other options to this typedef, which include settings on how the datatype responds to rounding and overflow, but I do not intend to get that much in detail.
 
 This type can be casted to other types very easily, and has functions that do this as well. All is detailed in the Siemens document
+
+Because we will be doing multiplication, the types will switch often. According to Siemens...
+![image](https://user-images.githubusercontent.com/41880178/159082742-b2cb9605-f0a1-455d-bc82-48228efe0f64.png)
+Which means that we will have to find a way to capture this new type. Does the "auto" type work? not sure yet, will test...
+
+The built in way to determine this new type would be contained in this example below:
+![image](https://user-images.githubusercontent.com/41880178/159083140-2098d0ca-4201-4346-94dd-11dcf759204f.png)
+And finding the type for an operation a*b +c would be
+![image](https://user-images.githubusercontent.com/41880178/159083360-954175b5-d42a-4087-9bdd-6ac083c63d2d.png)
+ 
