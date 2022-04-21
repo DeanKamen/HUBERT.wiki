@@ -16,4 +16,6 @@ To test if the installation works:
 2. type in the command "devenv /useenv" to launch a Visual Studios 2017 session with environment variables correctly assigned. Visual studios solutions need to be set up with the proper options according to the User guide, however, OpenCL-HUBERT.sln should open up and compile properly.
 3. "build.bat" calls the i++ command. Use this to test if your installation can compile the OpenCL-HUBERT project.
 
+To start a new project, follow [THIS](https://www.intel.com/content/www/us/en/docs/programmable/683131/20-1/using-with-microsoft-visual-studio-on.html) tutorial
+
 
