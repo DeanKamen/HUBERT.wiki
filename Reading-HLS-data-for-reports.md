@@ -4,7 +4,7 @@ Both can be found on the summary page of the HLS report.
 
 ![image](https://user-images.githubusercontent.com/41880178/165634626-9657e85b-0232-4df8-b139-ad614633e619.png)
 
-Note that the HLS estimation uses ALUTs while the Quartus estimation uses ALMs. As a rough translation, there are two ALUTs in one ALM. In my paper attached to this project, I simply redefined area*delay as ALMs*delay. The area analysis of system tab shows HLS data, not quartus data. Quartus data is the most valuable, as it includes the cost of the RTL elements, should you compile them.
+Note that the HLS estimation uses ALUTs while the Quartus estimation uses ALMs. As a rough translation, there are two ALUTs in one ALM. In my paper attached to this project, I simply redefined area\*delay as ALMs*delay. The area analysis of system tab shows HLS data, not quartus data. Quartus data is the most valuable, as it includes the cost of the RTL elements, should you compile them.
 
 Second is delay. There are a few elements to consider. Latency of the system is the time from an input x to an output f(x). It can be found as the number of cycles in the schedule viewer tab.
 ![image](https://user-images.githubusercontent.com/41880178/165635390-726de2cf-9b35-4309-b808-26a0755b06ac.png)
